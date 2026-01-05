@@ -1,0 +1,112 @@
+.login-container {
+  display: flex;
+  height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* LEFT SECTION */
+.login-left {
+  flex: 1;
+  background: url("./abesengin.jpeg")
+    center/cover no-repeat;
+  display: flex;
+  align-items: flex-end;
+  padding: 40px;
+  color: white;
+}
+
+.quote p {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.quote span {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* RIGHT SECTION */
+.login-right {
+  flex: 1;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.login-form {
+  max-width: 360px;
+}
+
+.login-form label {
+  font-size: 14px;
+  margin-top: 15px;
+  display: block;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #6c5ce7;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.or {
+  text-align: center;
+  margin: 15px 0;
+  color: #999;
+}
+
+.google-btn {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.google-btn img {
+  width: 18px;
+}
+
+.signup {
+  text-align: center;
+  margin-top: 20px;
+}
